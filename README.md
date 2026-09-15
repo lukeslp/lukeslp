@@ -1,38 +1,35 @@
 # Luke Steuber
 
-I am a speech-language pathologist and linguist. I build tools for communication, accessibility, and the places where language meets data.
+Speech-language pathologist, linguist, and assistive technology engineer. I build tools for communication and accessibility, then occasionally get distracted by orbital mechanics.
 
-[lukesteuber.com](https://lukesteuber.com) · [@lukesteuber.com on Bluesky](https://bsky.app/profile/lukesteuber.com) · luke@lukesteuber.com
+[![Website](https://img.shields.io/badge/Website-Visit-2563eb?style=flat-square)](https://lukesteuber.com) [![Public repositories](https://img.shields.io/badge/GitHub-Public_repositories-181717?style=flat-square&logo=github)](https://github.com/lukeslp?tab=repositories)
 
-## What I make
+## Start here
 
-### Communication and accessibility
+My work follows a few recurring questions: how people communicate, how an interface gets in the way, and what becomes visible when you give a dataset room to move.
 
-- **[WordBlocks](https://wordblocks.tech):** AAC for non-verbal communication. Drag words into a grammar rail with stable motor positions and contextual suggestions.
-- **[Data Poems](https://datapoems.io):** immersive visualizations that treat datasets as creative material. The work lives in the [data-poems](https://github.com/data-poems) organization.
+| Collection | What I make |
+| --- | --- |
+| [Actually Useful AI](https://github.com/actually-useful-ai) | Language-model applications, coding plugins, and tools for more accessible software. |
+| [Data Poems](https://github.com/data-poems) | Interactive visualizations and the datasets behind them. |
+| [Ambient Time](https://github.com/ambient-time) | Clocks, watch faces, and widgets. Time can look different. |
+| [One Impossible Thing](https://github.com/one-impossible-thing) | General software, useful experiments, and preserved earlier work. |
 
-### Language, research, and the sky
+## Selected work
 
-- **[Diachronica](https://diachronica.com):** an etymology explorer built from a 48-million-token corpus across 8,500 languages.
-- **[Orrery](https://orrery.solar):** an interactive route from Earth to the Oort Cloud, with 41,000 stars, 88 constellations, astronomical data, and live NASA and NOAA feeds.
-- **[Consensus](https://github.com/lukeslp/consensus):** a multi-model research debate engine.
+**Communication and accessibility.** [WordBlocks](https://wordblocks.tech) explores augmentative and alternative communication through words and grammar. [Accessibility Devkit](https://github.com/actually-useful-ai/accessibility-devkit) provides code-level accessibility tools; [Intentional UX](https://github.com/actually-useful-ai/intentional-ux) examines the paths people take through a product. I also maintain [Awesome Accessibility](https://github.com/lukeslp/awesome-accessibility), a collection of resources and practical references.
 
-### Social and developer tools
+**Language and data.** [Diachronica](https://diachronica.com) explores word origins. [Etymology Atlas](https://github.com/data-poems/etymology-atlas) collects linguistic relationships for further study. [Data Poems](https://datapoems.io) turns datasets into interactive experiences, while [Orrery](https://orrery.solar) gives the solar system considerably more screen time than a sensible scale would permit.
 
-- **[Skymarshal](https://skymarshal.blue):** Bluesky tooling across a CLI, web client, and published TypeScript SDK for the AT Protocol.
-- Smaller utilities cover alt text, font readability, pan and zoom, research metadata, and terminal workflows.
+**Tools for everyday work.** [Consensus](https://github.com/actually-useful-ai/consensus) compares research from multiple language models. [Skymarshal](https://skymarshal.blue) explores Bluesky, with a public [TypeScript toolkit](https://github.com/lukeslp/skymarshal-js). [CiteWright](https://github.com/lukeslp/citewright) finds paper metadata and renames research files, and [Fileherder](https://github.com/actually-useful-ai/fileherder) organizes scattered files.
 
-## This GitHub account
+## Use something, change something
 
-This account collects language, research, accessibility, and utility projects.
+Each repository has its own installation instructions and license. For a bug or a concrete improvement, start with that project's issue tracker. For a conversation about communication, accessibility, or collaboration, email me.
 
-- [etymology-atlas](https://github.com/lukeslp/etymology-atlas), a dataset of 4.17 million etymological relationships across 19,401 languages
-- [citewright](https://github.com/lukeslp/citewright), [fileherder](https://github.com/lukeslp/fileherder), and [zoooom](https://github.com/lukeslp/zoooom), practical tools for citation metadata, file organization, and image viewing
-- [skymarshal-js](https://github.com/lukeslp/skymarshal-js), the TypeScript SDK behind the Bluesky toolkit
+[Website](https://lukesteuber.com) · [Bluesky](https://bsky.app/profile/lukesteuber.com) · [Email](mailto:luke@lukesteuber.com)
 
-## Contact
+## Around here
 
-- **Email:** luke@lukesteuber.com
-- **Bluesky:** [@lukesteuber.com](https://bsky.app/profile/lukesteuber.com)
-- **Site:** [lukesteuber.com](https://lukesteuber.com)
-- **Portfolio:** [dr.eamer.dev/portfolio](https://dr.eamer.dev/portfolio/)
+[Luke Steuber](https://github.com/lukeslp) · [Data Poems](https://github.com/data-poems) · [Ambient Time](https://github.com/ambient-time) · [Actually Useful AI](https://github.com/actually-useful-ai) · [One Impossible Thing](https://github.com/one-impossible-thing)
+

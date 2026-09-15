@@ -27,9 +27,10 @@ My work follows a few recurring questions: how people communicate, how an interf
 
 Each repository has its own installation instructions and license. For a bug or a concrete improvement, start with that project's issue tracker. For a conversation about communication, accessibility, or collaboration, email me.
 
+The [README convention](docs/readme-convention.md) keeps descriptions, badges, and navigation consistent across these collections.
+
 [Website](https://lukesteuber.com) · [Bluesky](https://bsky.app/profile/lukesteuber.com) · [Email](mailto:luke@lukesteuber.com)
 
 ## Around here
 
 [Luke Steuber](https://github.com/lukeslp) · [Data Poems](https://github.com/data-poems) · [Ambient Time](https://github.com/ambient-time) · [Actually Useful AI](https://github.com/actually-useful-ai) · [One Impossible Thing](https://github.com/one-impossible-thing)
-

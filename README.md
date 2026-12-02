@@ -2,7 +2,7 @@
 
 Speech-language pathologist, linguist, and assistive technology engineer. I build tools for communication and accessibility, then occasionally get distracted by orbital mechanics.
 
-[Website](https://lukesteuber.com) · [Public repositories](https://github.com/lukeslp?tab=repositories)
+[![Website](https://img.shields.io/badge/Website-Visit-2563eb?style=flat-square)](https://lukesteuber.com) [![Public repositories](https://img.shields.io/badge/GitHub-Public_repositories-181717?style=flat-square&logo=github)](https://github.com/lukeslp?tab=repositories)
 
 ## Start here
 
@@ -27,7 +27,7 @@ My work follows a few recurring questions: how people communicate, how an interf
 
 Each repository has its own installation instructions and license. For a bug or a concrete improvement, start with that project's issue tracker. For a conversation about communication, accessibility, or collaboration, email me.
 
-The [README convention](docs/readme-convention.md) keeps descriptions, links, and navigation consistent across these collections.
+The [README convention](docs/readme-convention.md) keeps descriptions, badges, and navigation consistent across these collections.
 
 [Website](https://lukesteuber.com) · [Bluesky](https://bsky.app/profile/lukesteuber.com) · [Email](mailto:luke@lukesteuber.com)
 

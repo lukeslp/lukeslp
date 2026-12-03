@@ -38,7 +38,7 @@ Keep important actions available as ordinary text links or instructions too, so 
 
 ## Voice and evidence
 
-Write in plain language. Say what someone can do, then give the details needed to do it. Use “I” for the author's voice and credit Luke Steuber. Preserve collaborators' and third-party authors' credits.
+Write in plain language. Say what someone can do, then give the details needed to do it. Use “I” for the author's voice. Preserve collaborators' and third-party authors' credits.
 
 Describe compatibility and testing precisely. A successful build, an emulator check, a published download, and a test on a physical device are different evidence. State the relevant version and limitations. Link to supporting details when the claim needs them.
 
@@ -59,16 +59,14 @@ Use this footer on project READMEs:
 
 [Luke Steuber](https://github.com/lukeslp) · [Data Poems](https://github.com/data-poems) · [Ambient Time](https://github.com/ambient-time) · [Actually Useful AI](https://github.com/actually-useful-ai) · [One Impossible Thing](https://github.com/one-impossible-thing)
 
-Made by [Luke Steuber](https://lukesteuber.com). Questions or collaboration:
+Questions or collaboration:
 [luke@lukesteuber.com](mailto:luke@lukesteuber.com).
 ```
 
-Profiles can omit the repeated author credit and contact sentence when those already appear nearby. Project-specific support instructions belong above the footer.
+Profiles can omit the contact sentence when it already appears nearby. Project-specific support instructions belong above the footer.
 
 ## Applying it
 
 Apply this convention when creating, releasing, or revising a first-party repository. Bring existing public repositories into line in reviewed batches. Check every added destination and inspect the rendered README before publishing.
 
 Adapt the structure to the material: datasets need provenance and data terms; archives need their status and any successor; profiles need an overview of the work. Private projects can use the same style with destinations available to their readers. Formatting changes do not authorize publication, ownership changes, or relicensing.
-
-Made by [Luke Steuber](https://lukesteuber.com).
